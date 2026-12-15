@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vesper Lane — Mark It or Bank It</title>
+<style>
+  html, body { margin: 0; min-height: 100%; background: #191423; }
+  body { display: grid; place-items: center; min-height: 100vh; }
+  canvas {
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 1280 / 720;
+    display: block;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+    touch-action: manipulation;
+    cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Vesper Lane spot-the-difference game"></canvas>
+<noscript>Vesper Lane needs JavaScript — Mara insists.</noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
